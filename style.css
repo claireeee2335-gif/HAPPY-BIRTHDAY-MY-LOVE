@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #fff0f6, #ffe3ec);
+  overflow: hidden;
+}
+
+.screen {
+  height: 100vh;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.screen.active {
+  display: flex;
+}
+
+h1 {
+  color: #d6336c;
+  margin-bottom: 15px;
+}
+
+p {
+  color: #555;
+  max-width: 650px;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #ff85a1;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff5c8a;
+  transform: scale(1.05);
+}
+
+/* Cute box */
+.box {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  font-size: 14px;
+}
+
+/* Letter */
+.letter {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+  max-width: 700px;
+  text-align: left;
+}
+
+.letter p {
+  margin-bottom: 15px;
+}
+
+/* Floating hearts */
+.floating-hearts::before {
+  content: "💗 💕 💖 💞 💓 🌸 🎀";
+  position: fixed;
+  top: -10%;
+  width: 100%;
+  text-align: center;
+  animation: float 12s linear infinite;
+  opacity: 0.25;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(120vh); }
+}
+
+/* Glitter cursor */
+.sparkle {
+  position: fixed;
+  pointer-events: none;
+  width: 8px;
+  height: 8px;
+  background: radial-gradient(circle, #ffb3c6, transparent);
+  border-radius: 50%;
+  animation: sparkleFade 0.8s forwards;
+}
+
+@keyframes sparkleFade {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(2); }
+}

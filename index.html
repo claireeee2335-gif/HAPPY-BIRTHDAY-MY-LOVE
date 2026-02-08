@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+  <source src="elvis.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Floating Hearts -->
+<div class="floating-hearts"></div>
+
+<!-- SCREEN 1 -->
+<section class="screen active" id="screen1">
+  <h1>Hey you 💕</h1>
+  <p>I made something special just for you</p>
+  <button onclick="nextScreen(2)">Tap here ✨</button>
+</section>
+
+<!-- SCREEN 2 -->
+<section class="screen" id="screen2">
+  <h1>🎀 A Little Surprise 🎀</h1>
+
+  <div class="box">
+    <p>
+      I know your birthday is on <b>20th February</b>,  
+      but I couldn’t wait any longer 🥺💗
+    </p>
+    <p>
+      So here’s a tiny early birthday gift,  
+      made with all my love.
+    </p>
+  </div>
+
+  <button onclick="nextScreen(3)">Open it 💌</button>
+</section>
+
+<!-- SCREEN 3 -->
+<section class="screen" id="screen3">
+  <h1>🎂 Happy Early Birthday 🎂</h1>
+
+  <div class="cards">
+    <div class="card">💗 You are so loved</div>
+    <div class="card">🌷 You feel like home</div>
+    <div class="card">✨ You make my days brighter</div>
+    <div class="card">🎀 You mean everything to me</div>
+  </div>
+
+  <button onclick="nextScreen(4)">Read this 💖</button>
+</section>
+
+<!-- SCREEN 4 -->
+<section class="screen" id="screen4">
+  <h1>A Note From My Heart 💕</h1>
+
+  <!-- TYPING EFFECT CONTAINER -->
+  <div class="letter"></div>
+
+  <button onclick="nextScreen(5)">One last thing 🎀</button>
+</section>
+
+<!-- SCREEN 5 -->
+<section class="screen" id="screen5">
+  <h1>💞 I Love You 💞</h1>
+  <p>
+    Happy Early Birthday, my favorite person 💗<br>
+    I hope this made you smile.
+  </p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
